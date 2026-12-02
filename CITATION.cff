@@ -1,10 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite both it and the paper below."
-title: "OpenClaw: WhatsApp-Native Agentic LLM Orchestration for Multi-Domain Small-Business Operations"
+title: "OpenClaw Deployment Case Study: WhatsApp-Native Agentic LLM Operations (companion repository)"
 abstract: >
-  OpenClaw is a WhatsApp-native agentic LLM orchestration system deployed across
-  three Indian SMB production instances. It treats WhatsApp as the primary operating
-  interface, layering persistent memory (Mem0), semantic search (Qdrant), and local
+  Companion repository for a production deployment case study of OpenClaw, the
+  open-source (MIT) agent gateway created by Peter Steinberger and contributors
+  (https://github.com/openclaw/openclaw); the author did not write OpenClaw. The
+  deployment spans three instances for two Indian SMBs, treats WhatsApp as the primary operating
+  interface, and layers persistent memory (Mem0), semantic search (Qdrant), and local
   inference (Ollama) to enable multi-domain business automation without proprietary
   SaaS platforms. This companion repository contains the sanitized reference
   architecture and non-sensitive configuration patterns described in the paper.
@@ -17,8 +19,8 @@ authors:
 version: "1.0.0"
 date-released: "2026-04-21"
 license: CC-BY-4.0
-repository-code: "https://github.com/Vibhav-Aggarwal/openclaw"
-url: "https://github.com/Vibhav-Aggarwal/openclaw"
+repository-code: "https://github.com/Vibhav-Aggarwal/openclaw-whatsapp-case-study"
+url: "https://github.com/Vibhav-Aggarwal/openclaw-whatsapp-case-study"
 keywords:
   - agentic LLM
   - WhatsApp automation
@@ -31,10 +33,17 @@ keywords:
   - small business AI
 preferred-citation:
   type: article
-  title: "OpenClaw: WhatsApp-Native Agentic LLM Orchestration for Multi-Domain Small-Business Operations — A Three-Instance Production Case Study"
+  title: "WhatsApp-Native Agentic LLM Operations for Small Businesses: A Three-Instance Production Case Study of the Open-Source OpenClaw Gateway"
   authors:
     - family-names: Aggarwal
       given-names: Vibhav
       orcid: "https://orcid.org/0009-0000-7686-7119"
   year: 2026
-  doi: "10.5281/zenodo.19679449"
+  doi: "10.5281/zenodo.24738563"
+references:
+  - type: software
+    title: "OpenClaw"
+    authors:
+      - name: "Peter Steinberger and OpenClaw contributors"
+    repository-code: "https://github.com/openclaw/openclaw"
+    license: MIT
